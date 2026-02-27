@@ -1,0 +1,15 @@
+{
+  "name": "coachs-corner",
+  "version": "1.0.0",
+  "description": "Coach's Corner — Valorant Scrim Tracker",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --win"
+  },
+  "author": "Coach's Corner",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^28.0.0"
+  }
+}
